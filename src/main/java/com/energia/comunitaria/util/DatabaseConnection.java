@@ -50,7 +50,7 @@ public class DatabaseConnection {
      * deberían almacenarse en variables de entorno o archivos de configuración
      * externos, no directamente en el código fuente.
      */
-    private static final String PASSWORD = "AVNS_6-XH-_3WL95ioDtb7Tk";
+  //  private static final String PASSWORD = "AVNS_6-XH-_3WL95ioDtb7Tk";
 
     // ========================================================================
     // MÉTODOS PÚBLICOS
